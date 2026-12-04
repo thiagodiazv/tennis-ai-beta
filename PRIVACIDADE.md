@@ -1,6 +1,6 @@
 # Política de privacidade — Tennis AI (beta)
 
-Atualizada em 25/11/2026.
+Atualizada em 02/12/2026.
 
 O Tennis AI é um app experimental, feito por uma pessoa (TDiaz Labs). Esta página explica, em linguagem simples,
 o que o app guarda, o que sai do seu celular e como pedir para apagar seus dados. Segue a Lei Geral de Proteção de
@@ -18,9 +18,11 @@ Dados (LGPD, Lei 13.709/2018).
 - **Vídeos e áudio:** o que você grava pelo app (câmera e microfone) ou escolhe para importar. O vídeo original fica
   onde está (galeria); o app guarda só uma cópia com os ralis cortados.
 - **Sessões:** a análise de cada sessão (ralis, golpes, placar, nome do adversário que você digitar).
-- **Relógio (para quem usa):** acelerômetro e giroscópio do pulso durante a sessão. Nada de batimentos, localização
-  ou outros dados de saúde. O relógio manda esses dados ao celular pelo sistema do Google para relógios (Wearable
-  Data Layer), que pode passar pela nuvem do Google.
+- **Relógio (para quem usa):** acelerômetro e giroscópio do pulso durante a sessão e, se você permitir, a
+  **frequência cardíaca** (batimentos por minuto) enquanto a sessão grava. Nada de localização, sono ou outros dados
+  de saúde, e o app não lê nada do Samsung Health nem do Health Connect. O relógio manda esses dados ao celular pelo
+  sistema do Google para relógios (Wearable Data Layer), que pode passar pela nuvem do Google. No celular, a
+  frequência cardíaca vira média, máxima e curva da sessão.
 - **Registro de falhas:** se o app fechar por erro, ele anota a falha (versão do app, modelo do celular, onde
   falhou). Esse registro fica no celular e só sai se você enviar.
 
@@ -39,7 +41,7 @@ seu vai junto. O GitHub, como qualquer site, vê o endereço de internet (IP) do
 
 Você escolhe por onde enviar (WhatsApp, e-mail, Drive…). Vai um arquivo `.zip` com:
 
-- a análise da sessão;
+- a análise da sessão (inclui a frequência cardíaca da sessão, se o relógio gravou);
 - seu nome e mão dominante, como estão no Perfil;
 - um código aleatório do app (não identifica o aparelho fora do app), modelo do celular, versão do Android e do app;
 - seu comentário, se escrever;
@@ -59,6 +61,8 @@ Você pode pedir para ver, corrigir ou apagar o que nos enviou, ou tirar seu con
 
 - **Câmera e microfone:** gravar a sessão. O som das raquetadas é usado para cortar os ralis.
 - **Notificações:** mostrar o andamento da análise.
+- **Frequência cardíaca (relógio):** mostrar seus batimentos na sessão. Se negar, o relógio grava a sessão sem
+  eles; dá para mudar nas configurações do relógio.
 - **Internet:** só a consulta de versão nova.
 
 ## Menores de idade
